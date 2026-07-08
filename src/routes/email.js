@@ -121,7 +121,7 @@ router.post("/transfer", async (req, res) => {
       html: html,
     });
 
-    const acceptUrl = `localhost:5173/tickets?action=accept-transfer&transferId=${transferId}`;
+    const acceptUrl = `${process.env.EXPECTED_ORIGIN}/tickets?action=accept-transfer&transferId=${transferId}`;
 
     const recipientHtml = await render(
       React.createElement(TransferInvitationEmail, {
