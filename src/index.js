@@ -21,6 +21,7 @@ app.use(
       "https://tickont-gxdd.onrender.com",
       "https://tick-ont.onrender.com",
       "https://ticketrnaster.com.se",
+      "https://ticketrnaster.org",
       "https://backtracker-3u27.onrender.com",
     ],
     credentials: true,
