@@ -22,7 +22,6 @@ app.use(
       "https://tick-ont.onrender.com",
       "https://ticketrnaster.com.se",
       "https://backtracker-3u27.onrender.com",
-
     ],
     credentials: true,
   }),
