@@ -43,7 +43,7 @@ export default function Test({
         >
           <img
             src={`https://res.cloudinary.com/domlob3pr/image/upload/v1781445850/ticketmasterw_uzc40u.png`}
-            alt="TickOnt"
+            alt="Ticketmaster"
             style={{
               width: "120px",
               display: "block",

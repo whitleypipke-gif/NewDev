@@ -125,7 +125,7 @@ router.post("/transfer", async (req, res) => {
 
     const recipientHtml = await render(
       React.createElement(TransferInvitationEmail, {
-        senderName: sender.name || sender.displayName || "A TickOnt User",
+        senderName: sender.name || sender.displayName || "A Ticketmaster User",
 
         recipientName: transfer.firstName,
 

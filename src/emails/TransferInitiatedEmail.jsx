@@ -56,7 +56,7 @@ export default function TransferInitiatedEmail({
               >
                 <img
                   src={`https://res.cloudinary.com/domlob3pr/image/upload/v1781445850/ticketmasterw_uzc40u.png`}
-                  alt="TickOnt"
+                  alt="Ticketmaster"
                   style={{
                     width: "125px",
                     marginTop: "20px",
@@ -342,7 +342,7 @@ export default function TransferInitiatedEmail({
                 </div>
                 <div>
                   <p className="text-[11px]">
-                    © Tickont <span className="text-[#024bde]">....</span> All
+                    © Ticketmaster <span className="text-[#024bde]">....</span> All
                     rights reserved
                   </p>
                 </div>
